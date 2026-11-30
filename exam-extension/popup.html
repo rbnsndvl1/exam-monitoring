@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Monitoring System</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h2>Exam Monitoring System</h2>
+            <p>Student Examination Portal</p>
+        </div>
+
+        <!-- Student Joining Form -->
+        <div class="form-container" id="joinSection">
+
+            <h3>Join Examination</h3>
+
+            <form id="joinForm">
+
+                <label for="fullName">Full Name</label>
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <label for="email">School Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your school email"
+                    required
+                >
+
+                <label for="examCode">Examination Code</label>
+                <input
+                    type="text"
+                    id="examCode"
+                    placeholder="Enter exam code"
+                    required
+                >
+
+                <button type="submit" id="joinButton">
+                    Join Examination
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </div>
+
+        <!-- Joined Examination Section -->
+        <div class="form-container" id="examSection" hidden>
+
+            <h3>Examination Details</h3>
+
+            <p class="detail-label">Student Name</p>
+            <p class="detail-value" id="displayName"></p>
+
+            <p class="detail-label">Examination</p>
+            <p class="detail-value" id="displayExamTitle"></p>
+
+            <div class="status-container">
+                <span class="status-dot"></span>
+                <span id="examStatus">Ready to start</span>
+            </div>
+
+            <button type="button" id="startButton">
+                Start Examination
+            </button>
+
+            <button id="finishExamButton" hidden>
+                Finish Examination
+            </button>
+
+            <button id="returnToLoginButton" hidden>
+                Return to Login
+            </button>
+
+            <p id="examMessage"></p>
+
+        </div>
+
+        <div class="footer">
+            <p>Exam Monitoring System</p>
+        </div>
+
+    </div>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>

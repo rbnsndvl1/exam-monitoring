@@ -1,0 +1,22 @@
+
+{
+  "manifest_version": 3,
+  "name": "Exam Monitoring System",
+  "version": "1.0.0",
+  "description": "Student examination access and browser activity monitoring.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "windows"
+  ],
+  "host_permissions": [
+    "http://localhost/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Exam Monitoring System"
+  }
+}

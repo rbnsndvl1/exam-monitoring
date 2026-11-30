@@ -1,0 +1,136 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 350px;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+.container {
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h2 {
+    color: #243b64;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.header p {
+    color: #777;
+    font-size: 13px;
+}
+
+.form-container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.form-container h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #444;
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #315b9b;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 6px;
+    background: #315b9b;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #244779;
+}
+
+button:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+#message {
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.footer {
+    text-align: center;
+    color: #888;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.detail-label {
+    color: #777;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.detail-value {
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.status-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #e8f5e9;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #2e7d32;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    background: #4caf50;
+    border-radius: 50%;
+}
